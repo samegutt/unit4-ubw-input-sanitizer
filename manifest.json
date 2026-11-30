@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Unit4 UBW Numpad Decimal",
+  "version": "1.0.0",
+  "description": "Use the numpad decimal key to enter decimal hours in Unit4 UBW.",
+  "content_scripts": [
+    {
+      "matches": ["https://ubw.unit4cloud.com/*"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ]
+}
